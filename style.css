@@ -1,0 +1,76 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fundo com imagem (adicione depois) */
+body {
+    height: 100vh;
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Coloque sua imagem aqui */
+    background: url("img/cavaleiros.avif") no-repeat center center/cover;
+}
+
+/* Camada escura/transparente por cima da imagem */
+.overlay {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6); /* controla transparência */
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+
+/* Conteúdo principal */
+.container {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 40px;
+    border-radius: 15px;
+    border: 2px solid gold;
+    box-shadow: 0 0 20px gold;
+}
+
+/* Título estilo épico */
+h1 {
+    font-size: 2.5rem;
+    color: gold;
+    text-shadow: 0 0 10px gold;
+    margin-bottom: 10px;
+}
+
+/* Subtítulo */
+.subtitle {
+    margin-bottom: 30px;
+    font-size: 1.2rem;
+    color: #ddd;
+}
+
+/* Botão */
+button {
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(45deg, gold, orange);
+    color: #000;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+/* Efeito hover */
+button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px gold;
+}

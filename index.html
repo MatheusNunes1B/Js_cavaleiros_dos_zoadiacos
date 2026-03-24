@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Batalha das 12 Casas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="overlay"></div>
+
+    <main class="container">
+        <h1>Batalha das 12 Casas</h1>
+        <p class="subtitle">Desperte o seu cosmo e enfrente os Cavaleiros de Ouro</p>
+
+        <button onclick="rodarCodigo()">Iniciar Jornada</button>
+    </main>
+
+    <script>
+        async function rodarCodigo() {
+
+            let nome = prompt("Nome:");
+            let cosmoInicial = Number(prompt("Cosmo Inicial (0 a 10000):"));
+
+            if (isNaN(cosmoInicial) || cosmoInicial <= 0) {
+                alert("Valor de cosmo inválido!");
+                return;
+            }
+
+            let sacrificio = confirm("Você deseja sacrificar um dos seus sentidos em troca de receber o dobro de cosmo?");
+
+            if (sacrificio) {
+                cosmoInicial *= 2;
+                alert("Você sacrificou um sentido... seu cosmo dobrou!");
+            }
+
+            alert("A Batalha das 12 Casas vai começar!");
+
+            for (let i = 1; i <= 12; i++) {
+
+                let cosmoInimigo = Math.floor(Math.random() * 1000) + 1;
+
+                cosmoInicial -= cosmoInimigo;
+
+                alert(`${i}ª casa
+Nome: ${nome}
+Cosmo do Inimigo: ${cosmoInimigo}
+Seu Cosmo Atual: ${cosmoInicial > 0 ? cosmoInicial : 0}`);
+
+                if (cosmoInicial <= 0) {
+                    alert("Você foi derrotado...");
+                    return;
+                }
+            }
+
+            alert(`Parabéns ${nome}! Você venceu a Batalha das 12 Casas!
+Cosmo restante: ${cosmoInicial}`);
+        }
+    </script>
+
+</body>
+</html>
