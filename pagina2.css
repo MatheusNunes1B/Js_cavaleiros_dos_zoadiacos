@@ -1,0 +1,106 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY COM IMAGEM */
+body {
+    font-family: 'Lato', sans-serif;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: url("img/cavaleiro2.png") no-repeat center center/cover;
+
+    position: relative;
+}
+
+/* OVERLAY (escurece fundo) */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(255, 255, 255, 0.6);
+
+    z-index: 0;
+}
+
+/* CONTAINER PRINCIPAL */
+.container-oraculo {
+    position: relative;
+    z-index: 1;
+
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+
+    width: 90%;
+    max-width: 500px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border-top: 5px solid gold;
+}
+
+/* TÍTULOS */
+h1, h2 {
+    font-family: 'Cinzel', serif;
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+/* TEXTO */
+p {
+    margin-bottom: 20px;
+    color: #555;
+}
+
+/* INPUT */
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+
+    border-radius: 8px;
+    border: 2px solid #ccc;
+}
+
+/* BOTÕES */
+button {
+    padding: 12px 25px;
+    margin-top: 15px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: linear-gradient(45deg, gold, orange);
+    color: #000;
+
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px gold;
+}
+
+/* IMAGEM */
+#imagem-cavaleiro {
+    width: 120px;
+    margin-bottom: 20px;
+}
+
+/* ESCONDER */
+.oculto {
+    display: none;
+}

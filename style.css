@@ -1,76 +1,85 @@
-/* Reset básico */
+/* Reset */
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Fundo com imagem (adicione depois) */
+/* Fundo estilo épico */
 body {
     height: 100vh;
     font-family: 'Trebuchet MS', sans-serif;
-    color: #fff;
     display: flex;
     justify-content: center;
     align-items: center;
-
-    /* Coloque sua imagem aqui */
-    background: url("img/cavaleiros.avif") no-repeat center center/cover;
+    background: url("img/image.png") no-repeat center center/cover;
+    color: #fff;
 }
 
-/* Camada escura/transparente por cima da imagem */
+/* Overlay escuro */
 .overlay {
     position: absolute;
     width: 100%;
     height: 100%;
-    background: rgba(0, 0, 0, 0.6); /* controla transparência */
+    background: rgba(0, 0, 0, 0.7);
     top: 0;
     left: 0;
     z-index: 0;
 }
 
-/* Conteúdo principal */
+/* Container central */
 .container {
     position: relative;
     z-index: 1;
     text-align: center;
-    background: rgba(0, 0, 0, 0.5);
-    padding: 40px;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 50px;
     border-radius: 15px;
     border: 2px solid gold;
-    box-shadow: 0 0 20px gold;
+    box-shadow: 0 0 25px gold;
 }
 
-/* Título estilo épico */
+/* Título */
 h1 {
-    font-size: 2.5rem;
+    font-size: 2.8rem;
     color: gold;
-    text-shadow: 0 0 10px gold;
-    margin-bottom: 10px;
+    text-shadow: 0 0 15px gold;
+    margin-bottom: 15px;
 }
 
 /* Subtítulo */
 .subtitle {
-    margin-bottom: 30px;
     font-size: 1.2rem;
+    margin-bottom: 40px;
     color: #ddd;
 }
 
-/* Botão */
+/* Botões */
 button {
-    padding: 15px 30px;
+    display: block;
+    width: 100%;
+    max-width: 320px;
+    margin: 15px auto;
+    padding: 15px;
     font-size: 1.1rem;
+    font-weight: bold;
     border: none;
-    border-radius: 8px;
+    border-radius: 10px;
+    cursor: pointer;
+
     background: linear-gradient(45deg, gold, orange);
     color: #000;
-    cursor: pointer;
+
     transition: 0.3s;
-    font-weight: bold;
 }
 
-/* Efeito hover */
+/* Hover épico */
 button:hover {
     transform: scale(1.1);
-    box-shadow: 0 0 15px gold;
+    box-shadow: 0 0 20px gold;
+}
+
+/* Efeito clique */
+button:active {
+    transform: scale(0.97);
 }

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oráculo de Ouro</title>
+
+    <link rel="stylesheet" href="pagina2.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- FUNDO ESCURO -->
+    <div class="overlay"></div>
+
+    <main class="container-oraculo">
+
+        <!-- ENTRADA -->
+        <section class="entrada-oraculo">
+            <h1>ORÁCULO DE OURO</h1>
+            <p>Descubra qual Cavaleiro de Ouro protege o seu destino.</p>
+
+            <label>Data de nascimento:</label>
+            <input type="date" id="data-nascimento">
+
+            <button id="botao-elevar">ELEVAR COSMO</button>
+        </section>
+
+        <!-- SAÍDA -->
+        <section class="saida-oraculo oculto">
+            <img id="imagem-cavaleiro" src="img/cavaleiro.png">
+
+            <h2 id="nome-cavaleiro"></h2>
+            <p id="descricao-cavaleiro"></p>
+
+            <button id="botao-voltar">VOLTAR</button>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
